@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Produção Leiteira</title>
+<meta name="description" content="Ordenha por vaca, queda de produção, entrega ao laticínio e custo por litro.">
+<meta name="theme-color" content="#24506B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo"><div class="marca"><div class="esq"><span class="logo" aria-hidden="true"></span><div><b>Produção Leiteira</b><small id="negocio"></small></div></div><button type="button" class="sync" id="sync" data-sync hidden></button></div></header>
+<main id="app"></main>
+<nav class="abas" id="abas" aria-label="Seções">
+  <button type="button" data-tab="hoje" aria-current="page">Hoje</button>
+  <button type="button" data-tab="lancar">Lançar</button>
+  <button type="button" data-tab="vacas">Vacas</button>
+  <button type="button" data-tab="mes">Mês</button>
+  <button type="button" data-tab="ajustes">Ajustes</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
